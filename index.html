@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celestia Royal | The Pinnacle of Luxury</title>
+    <meta name="description"
+        content="Experience unmatched luxury at Celestia Royal. Book your stay in our exclusive suites.">
+
+    <!-- Fonts: Playfair Display (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Celestia Royal</a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#suites">Suites</a></li>
+                <li><a href="#dining">Dining</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#book" class="btn-primary nav-btn">Reserve</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Beyond Luxury</h1>
+            <p class="fade-in-up delay-1">An oasis of elegance in the heart of the city.</p>
+            <a href="#suites" class="btn-primary fade-in-up delay-2">Discover Suites</a>
+        </div>
+
+        <!-- Booking Widget -->
+        <div class="booking-widget fade-in-up delay-3">
+            <form class="booking-form">
+                <div class="form-group">
+                    <label>Check In</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Check Out</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select>
+                        <option>2 Adults</option>
+                        <option>1 Adult</option>
+                        <option>Family (2+2)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-secondary">Check Availability</button>
+            </form>
+        </div>
+    </header>
+
+    <!-- Featured Suites -->
+    <section id="suites" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Accommodations</span>
+                <h2>Exquisite Living</h2>
+                <p>Designed for the discerning traveler, our suites offer a perfect blend of comfort and style.</p>
+            </div>
+
+            <div class="grid-3">
+                <!-- Royal Suite -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/suite.png" alt="Royal Suite">
+                        <div class="price-tag">From $1,200/night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Royal Ocean Suite</h3>
+                        <p>Panoramic ocean views, private terrace, and bespoke furnishings.</p>
+                        <ul class="features">
+                            <li><i class="fas fa-ruler-combined"></i> 120m²</li>
+                            <li><i class="fas fa-bed"></i> King Bed</li>
+                            <li><i class="fas fa-bath"></i> Marble Bath</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Penthouse -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/hero.png" alt="Penthouse">
+                        <div class="price-tag">From $2,500/night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>The Penthouse</h3>
+                        <p>The ultimate sanctuary with a private infinity pool and butler service.</p>
+                        <ul class="features">
+                            <li><i class="fas fa-ruler-combined"></i> 250m²</li>
+                            <li><i class="fas fa-swimming-pool"></i> Private Pool</li>
+                            <li><i class="fas fa-user-tie"></i> Butler</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Garden Villa -->
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/pool.png" alt="Garden Villa">
+                        <div class="price-tag">From $900/night</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Garden Villa</h3>
+                        <p>Secluded luxury surrounded by lush tropical gardens.</p>
+                        <ul class="features">
+                            <li><i class="fas fa-ruler-combined"></i> 90m²</li>
+                            <li><i class="fas fa-leaf"></i> Private Garden</li>
+                            <li><i class="fas fa-hot-tub"></i> Jacuzzi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining & Experience -->
+    <section id="dining" class="section bg-dark">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-content">
+                    <span class="subtitle">Culinary Delights</span>
+                    <h2>Al Fresco Dining</h2>
+                    <p>Savor exquisite Mediterranean cuisine while watching the sunset over the horizon. Our
+                        award-winning chefs create masterpieces using only the freshest local ingredients.</p>
+                    <a href="#" class="btn-primary">View Menu</a>
+                </div>
+                <div class="split-image">
+                    <img src="assets/dining.png" alt="Al Fresco Dining">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Relax & Rejuvenate</span>
+                <h2>World-Class Amenities</h2>
+                <p>Indulge in our premium facilities designed for your ultimate comfort.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/spa.png" alt="Celestial Spa">
+                    </div>
+                    <div class="card-content">
+                        <h3>Celestial Spa</h3>
+                        <p>Holistic treatments and massages in a serene environment.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/gym.png" alt="Fitness Center">
+                    </div>
+                    <div class="card-content">
+                        <h3>State-of-the-Art Gym</h3>
+                        <p>Stay fit with modern equipment and panoramic city views.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="assets/concierge.png" alt="Concierge">
+                    </div>
+                    <div class="card-content">
+                        <h3>24/7 Concierge</h3>
+                        <p>Personalized service to fulfill your every request.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback / Testimonials -->
+    <section id="reviews" class="section bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Guest Stories</span>
+                <h2>Unforgettable Moments</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The most incredible hotel experience of my life. The Royal Suite was breathtaking."</p>
+                    <div class="author">- Sarah Jenkins, New York</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Impeccable service and the dining was world-class. Highly recommended."</p>
+                    <div class="author">- Michael Chen, London</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"A true paradise. The infinity pool at sunset is a memory I'll cherish forever."</p>
+                    <div class="author">- Emma Dubois, Paris</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>Celestia Royal</h2>
+                    <p>Redefining Luxury.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <p>123 Paradise Blvd, Beverly Hills</p>
+                    <p>+1 (555) 000-0000</p>
+                    <p>reservations@celestiaroyal.com</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Celestia Royal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
